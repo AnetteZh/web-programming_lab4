@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Weather forecast for 3 days">
+    <title>Weather near you</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+    <main class="app">
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">Weather for every day</p>
+                <h1>Weather nearby</h1>
+            </div>
+            <button class="refresh-button" id="refresh-button" type="button" hidden>
+                <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+                Refresh
+            </button>
+        </header>
+
+        <p class="app-message" id="app-message" role="status" aria-live="polite">
+            Loading
+        </p>
+
+        <section class="city-form-section" id="city-form-section" hidden>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Your locations</p>
+                    <h2 id="city-form-title">Add a city</h2>
+                </div>
+            </div>
+
+            <form class="city-form" id="city-form" autocomplete="off">
+                <div class="search-field">
+                    <label class="visually-hidden" for="city-input">City name</label>
+                    <input
+                        id="city-input"
+                        name="city"
+                        type="text"
+                        placeholder="Start typing the city name"
+                        minlength="2"
+                        aria-describedby="city-error"
+                    >
+                    <ul class="suggestions" id="city-suggestions" role="listbox"></ul>
+                    <p class="field-error" id="city-error" aria-live="polite"></p>
+                </div>
+                <button class="primary-button" id="city-submit" type="submit">Add a city</button>
+            </form>
+        </section>
+
+        <section class="weather-section" id="weather-section" hidden>
+            <div class="section-heading forecast-heading">
+                <div>
+                    <p class="eyebrow">Forecast</p>
+                    <h2>Weather in the chosen city</h2>
+                </div>
+            </div>
+
+            <nav class="city-tabs" id="city-tabs" aria-label="City choice"></nav>
+            <section class="forecast-panel" id="forecast-panel" aria-live="polite" aria-busy="false"></section>
+        </section>
+
+        <footer class="app-footer">
+            <span>Forecast data: <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a></span>
+        </footer>
+    </main>
+</body>
+</html>
