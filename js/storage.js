@@ -65,7 +65,7 @@ export function saveAppData(data) {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
         return true;
     } catch (error) {
-        console.error('Не удалось сохранить города:', error);
+        console.error('Unable to load the cities:', error);
         return false;
     }
 }
