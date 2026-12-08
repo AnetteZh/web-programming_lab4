@@ -25,7 +25,7 @@ export function setupCitySearch() {
         if (cities.length === 0) {
             const emptyItem = document.createElement('li');
             emptyItem.className = 'suggestion-empty';
-            emptyItem.textContent = 'Город не найден. Попробуйте другое название.';
+            emptyItem.textContent = 'City not found. Try another name';
             suggestions.appendChild(emptyItem);
             suggestions.classList.add('is-visible');
             return;
@@ -72,7 +72,7 @@ export function setupCitySearch() {
             try {
                 const cities = await searchCities(query);
 
-                // Игнорируем ответ от предыдущего запроса, если пользователь уже изменил текст.
+                // Игнорируем ответ от предыдущего запроса, если пользователь уже изменил текст
                 if (currentRequestNumber !== requestNumber) {
                     return;
                 }
@@ -80,7 +80,7 @@ export function setupCitySearch() {
                 showSuggestions(cities);
             } catch (requestError) {
                 if (currentRequestNumber === requestNumber) {
-                    showSearchError('Не удалось загрузить список городов. Проверьте интернет.');
+                    showSearchError('Unable to load the city list. Check the Internet connection.');
                 }
             }
         }, 350);

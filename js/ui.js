@@ -76,7 +76,7 @@ export function renderCityTabs(locations, activeLocationId, onSelect, onRemove) 
         group.appendChild(tab);
 
         if (!location.isPrimary) {
-            const removeButton = createElement('button', 'remove-city-button', '×');
+            const removeButton = createElement('button', 'remove-city-button', 'X');
             removeButton.type = 'button';
             removeButton.setAttribute('aria-label', `Remove city ${location.name}`);
             removeButton.addEventListener('click', () => onRemove(location.id));
