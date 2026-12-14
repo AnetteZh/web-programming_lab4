@@ -24,7 +24,7 @@ export async function searchCities(query) {
     const url = new URL(GEOCODING_URL);
     url.searchParams.set('name', query.trim());
     url.searchParams.set('count', '7');
-    url.searchParams.set('language', 'ru');
+    url.searchParams.set('language', 'en');
     url.searchParams.set('format', 'json');
 
     const data = await getJson(url);
