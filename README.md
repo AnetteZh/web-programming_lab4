@@ -10,6 +10,11 @@
 * В интерфейсе есть кнопка "Refresh" по которой будет заново запрашиваться информация о погоде (повторная отправка запроса на сервер)
 * При перезагрузке приложения, информация о текущем местоположении (или вручную введенном городе) остается, как и для дополнительных городов, которые ввел пользователь
 
+
+Использованный стек: HTML, CSS, JS
+
 Залитая страница: https://anettezh.github.io/anettezh.github.io-weather/
+
 Скринкаст работы: https://drive.google.com/file/d/15mql54UohcvZsTiqGQgvlHm1LwNiLJJ7/view?usp=sharing
+
 Презентация (доклад) о ЛР: https://drive.google.com/file/d/1_i8FPw4mfJ4XciYt_mQg25-9RzGt1whN/view?usp=sharing
